@@ -1,0 +1,5 @@
+playwright==1.56.0
+requests==2.32.3
+pytz==2023.3
+fastapi==0.115.12
+uvicorn==0.34.3

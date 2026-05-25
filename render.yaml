@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: universe
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+
+    envVars:
+      - key: LOGIN
+        sync: false
+      - key: PASSWORD
+        sync: false
+      - key: MAIN_URl
+        sync: false
+      - key: TEST_API_URL
+        sync: false
+      - key: TYPE
+        sync: false
+      - key: PORT
+        value: 8000
